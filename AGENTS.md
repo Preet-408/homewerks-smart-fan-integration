@@ -4,14 +4,17 @@ ijfw_schema: 1
 type: software
 primary_type: software
 secondary_types: []
-confidence: 0.732
-detected_at: 2026-11-22T08:10:02.654Z
+confidence: 0.907
+detected_at: 2026-11-24T22:59:10.361Z
 signals:
+  - kind: agents_md_frontmatter
+    weight: 0.9
+    value: software
   - kind: file_extension_ratio
     weight: 0.7
     domain: software
     ratio: 1
-    count: 11
+    count: 12
 ---
 # AGENTS.md
 
